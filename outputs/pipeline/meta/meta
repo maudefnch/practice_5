@@ -10,6 +10,7 @@ species_data|stem|e844db22b22b780e|0e0ae2aaf5dbb37b|3f74c10bfcc65db2|1346060348|
 ecoregions_species_data|stem|e3ce019ea0eeb117|1bf1226319f76f25|cc93bdea23b8976f|1378393546||t20789.6813120357s|s340550b|340550|rds|local|vector|||0.05||
 nb_ecoregions_data|stem|dfcaf5f1ed25ed6a|700652bbc201b1b4|c6d5d16963bb91d2|-377106602||t20789.6813167254s|s41098b|41098|rds|local|vector|||0.27||
 histo_plot|stem|ea55f42f1a179597|f94ac2535eff6ea5|6c00b6c8dd6a7cf6|-149862730||t20789.6827576901s|s246838b|246838|rds|local|vector|||0.92||
+plot_png|stem|f163659b5d2b76c9|4916377fbbfd85ac|b3a4c38c8769e2b2|-2054678782||t20789.6850812106s|s70b|70|rds|local|vector|||5.68||
 read_sp_eco|function|8d758afacdb658f6
 dl_wildfinder_data|function|9b388503a37e7c12
 add_ecoregions|function|0e4d2a4e22da85f6
@@ -19,4 +20,3 @@ read_sp_list|function|b623273eb4c0d134
 plot_counts|function|4eca8b79963a2b38
 count_ecoregions|function|82640c55bed4c38a
 select_species|function|174c6c59aacfa7da
-plot_png|stem|f163659b5d2b76c9|4916377fbbfd85ac|b3a4c38c8769e2b2|-2054678782||t20789.6850812106s|s70b|70|rds|local|vector|||5.68||

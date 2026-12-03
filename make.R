@@ -7,6 +7,7 @@
 
 ## Install packages ----
 pak::local_install_deps()
+renv::install()
 
 ## Load packages & functions ----
 
@@ -16,7 +17,7 @@ pak::local_install_deps()
 #source(here::here("analyses", "download-data.R"))
 
 ## Render Quarto document ----
-tar::tar_make()
+targets::tar_make()
 
 ## Pipeline
 targets::tar_config_set(
@@ -27,3 +28,5 @@ targets::tar_config_set(
 targets::tar_make()
 
 targets::tar_visnetwork()
+
+
